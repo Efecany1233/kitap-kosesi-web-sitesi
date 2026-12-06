@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #292d25;
+}
+
+.site-header {
+    background-color: #dce5d8;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #304b39;
+}
+
+.resimlilogo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-kitap {
+    width: 50px;
+    height: 55px;
+    border: 3px solid #304b39;
+    border-radius: 8px 3px 3px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #33503c;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #304b39;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a65f3d;
+}
+
+.site-main {
+    
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.site-section {
+    background-color: #fffdf8;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.buton {
+    display: inline-block;
+    background-color: #304b39;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    margin-top: 12px;
+    border-radius: 4px;
+}
+
+.kitaplar {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.kitap {
+    background-color: #f0eee5;
+    padding: 18px;
+    flex: 1 1 220px;
+    border-radius: 6px;
+}
+
+.kitap h3 {
+    color: #304b39;
+}
+
+.kitap a {
+    color: #a65f3d;
+    font-weight: bold;
+}
+
+.site-footer {
+    background-color: #304b39;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.site-footer h2 {
+    margin-bottom: 5px;
+}
+
+.site-footer h3 {
+    font-weight: normal;
+}
+
+.site-footer p {
+    font-size: 13px;
+    color: #dce5d8;
+}
+
+
