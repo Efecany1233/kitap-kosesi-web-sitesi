@@ -136,4 +136,38 @@ nav a:hover {
     color: #304b39;
 }
 
+.giris {
+    background-color: #e8e2d3;
+    text-align: center;
+    padding: 45px 25px;
+}
+
+.giris h1 {
+    color: #304b39;
+    font-size: 34px;
+}
+
+.giris p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+
+
+.inceleme {
+    line-height: 1.7;
+    scroll-margin-top: 20px;
+}
+
+.inceleme h3 {
+    color: #a65f3d;
+    margin-bottom: 5px;
+}
+
+.inceleme h2 {
+    color: #304b39;
+}
+
+
+
 
