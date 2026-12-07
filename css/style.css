@@ -123,4 +123,17 @@ nav a:hover {
     color: #dce5d8;
 }
 
+.kategori {
+    padding: 15px 5px;
+    border-bottom: 1px solid #ddd8cb;
+}
+
+.kategori:last-child {
+    border-bottom: none;
+}
+
+.kategori h2 {
+    color: #304b39;
+}
+
 
